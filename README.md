@@ -204,3 +204,11 @@ For technical support or questions about the Claims Management System, please co
 
 Built for PROG6212 - Advanced Programming Assignment
 Demonstrating MVC architecture, file handling, encryption, and real-time status tracking
+
+GitHub: https://github.com/Lebohang7843/PROG6212POE.git
+
+YouTube:
+https://youtu.be/rMGFJqLOnLA
+
+
+
